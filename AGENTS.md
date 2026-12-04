@@ -57,3 +57,36 @@ alongside backend/frontend/daemon.
 - Write for customers, not developers. Internal architecture belongs in the app repos.
 - Prefer short pages joined by navigation over long scrolling ones — Nextra's sidebar is
   the primary way people find things.
+
+## How we work
+
+- **What to work on:** `ROADMAP.md` in the workspace repo `Suprvisr-AI/workspace` (the
+  `SuprvisrAI/` folder this repo sits in). It puts GitHub issues in priority order. Work from an
+  issue; if the work has none, open one first.
+- **One issue per session.** Start a fresh session for it. Finish with a PR into `main` that says
+  `Closes #N`, or a comment on the issue saying where it stopped and what comes next. Findings,
+  plans and handoffs go in the issue (or the workspace `brain/` for design), not in a new markdown
+  file.
+- **Finish before starting.** If this repo already has 5 open PRs, land, rebase or close one
+  before opening another branch.
+- **Big or fuzzy work:** `/grill-with-docs`, then `/to-spec`, then `/to-tickets`. Then one ticket
+  per session with `/implement` or `/tdd`, and `/code-review` before the PR.
+- **Done means checked.** CI is green, and the PR says how the change was verified: the commands
+  run and what was seen.
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues on `Suprvisr-AI/docs`, via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default roles (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`,
+`wontfix`) plus priority `P1` (do next), `P2` (soon) and `P3` (later). See
+`docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root, created when a term or decision
+is settled. See `docs/agents/domain.md`.
