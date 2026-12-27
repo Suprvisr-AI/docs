@@ -1,37 +1,37 @@
 ---
-title: Self-Destructing Chats
+title: Temporary Chats
 description: Admin-controlled private chat mode — conversations that aren't stored in history unless the user chooses to save them.
 ---
 
 import { Callout, Steps } from 'nextra/components'
 
-# Self-Destructing Chats
+# Temporary Chats
 
-Self-Destructing Chats give your team a private space to ask questions without those conversations being stored in their permanent chat history. It's an **admin-controlled feature** — off by default — that organizations can enable to give employees a more personal, low-visibility way to use AI at work.
+Temporary chats give your team a private space to ask questions without those conversations being stored in their permanent chat history. It's an **admin-controlled feature** — off by default — that organizations can enable to give employees a more personal, low-visibility way to use AI at work.
 
-<img src="/gifs/features/self-destruct-overview.gif" alt="Self-destructing chat flow" style={{width: '100%', borderRadius: '8px'}} />
+<img src="/gifs/features/self-destruct-overview.gif" alt="Temporary chat flow" style={{width: '100%', borderRadius: '8px'}} />
 
 ---
 
 ## How it works
 
-When a user starts a self-destructing chat:
+When a user starts a temporary chat:
 
 1. They open a new chat and click the **Timer icon** at the top right
 2. The chat switches to private mode and the icon turns amber
 3. The conversation happens normally with the AI
-4. When the session ends, the chat is **not added to their history**
-5. If they want to keep it, they can click **Save** before closing
+4. Refreshing the page **deletes the chat and its files**. If the tab is closed instead, they are deleted about a day later
+5. To keep the chat, they click **Save** before that
 
 <Callout type="info">
-  Self-destructing chats are **not used to train or improve Suprvisr AI's models**. Some basic safety visibility is retained by the platform, but content is not stored for your team's access.
+  Temporary chats are **not used to train or improve Suprvisr AI's models**. Some basic safety visibility is retained by the platform, but content is not stored for your team's access.
 </Callout>
 
 ---
 
 ## Who can enable this feature?
 
-Self-Destructing Chats are **off by default** for all organizations. Administrators can enable it:
+Temporary chats are **off by default** for all organizations. Administrators can enable them:
 
 <Steps>
 
@@ -39,9 +39,9 @@ Self-Destructing Chats are **off by default** for all organizations. Administrat
 
 Click the **Settings** (gear icon) → select the **Organization** tab.
 
-### Find Self-Destructing Chats
+### Find Temporary chats
 
-Under the Admin Controls section, locate the Self-Destructing Chats toggle.
+Under **AI tools**, find the **Temporary chats** switch.
 
 ### Enable for your org
 
@@ -57,7 +57,7 @@ Turn it on. Team members will now see the Timer icon at the top right of every n
 
 ## What gets saved vs. what doesn't
 
-| Item | Self-destructing chat | Regular chat |
+| Item | Temporary chat | Regular chat |
 |---|---|---|
 | Conversation content | Not saved (unless user saves) | Saved to history |
 | Visible to admin | No (basic safety only) | Usage patterns visible |
@@ -67,7 +67,7 @@ Turn it on. Team members will now see the Timer icon at the top right of every n
 
 ---
 
-## For users: starting a private chat
+## For users: starting a temporary chat
 
 <Steps>
 
@@ -83,13 +83,9 @@ The icon turns amber: this chat is now private. Click it again to switch back.
 
 Ask what you need. The AI responds exactly as it would in a regular chat.
 
-### End the session
+### Save it if you want to keep it
 
-Close or navigate away — the chat will not appear in your history.
-
-### Save if needed
-
-If you want to keep the conversation, click **Save** before closing.
+Click **Save** in the amber bar at the top. If you don't, the chat and its files are deleted when you refresh the page, or about a day after you close the tab.
 
 </Steps>
 
