@@ -42,6 +42,6 @@ export default {
   },
   'member-invitations': 'Member Invitations',
   dashboards: 'Dashboards',
-  'self-destructing-chats': 'Self-Destructing Chats',
+  'self-destructing-chats': 'Temporary Chats',
   'feature-board': 'Feature Board'
 }
